@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "Cache Cleaner On Visit",
+  "version": "1.0.1",
+  "description": "Automatically clears cached content like cookies, and localStorage for configured domains after each visit.",
+  "permissions": ["browsingData", "cookies", "webNavigation", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "scripts": ["worker.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cache-cleaner-on-visit@martincaminoa",
+      "data_collection_permissions": {
+        "required": ["none"]
+      },
+      "strict_min_version": "140.0"
+    }
+  },
+  "author": "Martin Caminoa",
+  "homepage_url": "https://github.com/martin5211/CacheCleanerOnVisit",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png",
+    "256": "icons/icon256.png",
+    "512": "icons/icon512.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Cache Cleaner On Visit"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}
